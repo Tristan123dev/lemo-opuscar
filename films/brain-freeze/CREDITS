@@ -1,0 +1,17 @@
+Brain Freeze: third-party material in this film
+
+Style: Crayon World 3D, from the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar); the drawing engine in engine/ is
+adapted from styles/crayon-world/demo/engine (by 2nd1st), changed only to draw a vertical 1080x1920 frame. Licence: see the
+library's LICENSE.
+
+Font: Patrick Hand (Patrick Wagesreiter), SIL Open Font License 1.1, from Google Fonts. Licence: fonts/OFL-patrickhand.txt
+
+Voice: Kokoro-82M text-to-speech (hexgrad), Apache 2.0, voice am_michael, run offline through kokoro-onnx (MIT).
+
+Music: original score for this film. Music box: modelled in code (core/audio/pluck.py).
+Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  glockenspiel: Versilian Community Sample Library (VCSL), CC0 1.0
+  clarinet: VS Chamber Orchestra: Community Edition (VSCO 2 CE), CC0 1.0
+
+Sound effects: synthesised in code (core/audio/sfx.py and tools/score.py). No recordings.
+3D: three.js (MIT). Rendering: Playwright / Chromium.

@@ -1,0 +1,59 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "t0": 0.5,
+   "t1": 4.539,
+   "text": "This is what really happens inside your head when you get brain freeze."
+  },
+  {
+   "id": "l2",
+   "t0": 5.139,
+   "t1": 7.513,
+   "text": "Freezing ice cream hits the roof of your mouth."
+  },
+  {
+   "id": "l3",
+   "t0": 8.113,
+   "t1": 12.551,
+   "text": "Just above it are tiny blood vessels, and the cold makes them squeeze tight."
+  },
+  {
+   "id": "l4",
+   "t0": 13.151,
+   "t1": 18.181,
+   "text": "Scientists think your body then rushes warm blood back in, so they suddenly swell open."
+  },
+  {
+   "id": "l5",
+   "t0": 18.781,
+   "t1": 22.763,
+   "text": "Nerves feel that change, and fire a pain signal up to your brain."
+  },
+  {
+   "id": "l6",
+   "t0": 23.663,
+   "t1": 28.77,
+   "text": "But your brain gets confused about where it came from, and feels it in your forehead instead."
+  },
+  {
+   "id": "l7",
+   "t0": 29.47,
+   "t1": 34.602,
+   "text": "And nothing in your head is actually freezing. Your brain can't even feel pain itself."
+  },
+  {
+   "id": "l8",
+   "t0": 35.502,
+   "t1": 39.157,
+   "text": "To stop it, press your tongue against the roof of your mouth to warm it up."
+  },
+  {
+   "id": "l9",
+   "t0": 39.757,
+   "t1": 40.955,
+   "text": "Or just slow down."
+  }
+ ],
+ "dur": 43.555
+}
